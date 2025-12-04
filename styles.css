@@ -1,0 +1,77 @@
+
+
+body {
+      color: rgb(243, 226, 226);
+background-image: url('fundodecerejeira.jpg'); 
+background-repeat: no-repeat;
+background-size: cover;      
+background-attachment: fixed;
+background-color: rgba(212, 146, 146, 0.8); 
+    margin: 0px;
+    font-family: "Cinzel Decorative", serif;
+    margin-bottom: 100px;
+ }
+
+header {
+    border-bottom: solid 2px rgb(226, 154, 154);
+    padding: 20px;
+    font-size: 32px;
+    color:  rgb(100, 29, 2);
+}
+
+.chamada {
+	background: rgb(100, 17, 17);
+	padding-bottom: 80px;
+	padding-top: 80px;
+    padding-left: 80px;
+    padding-right: 80px;
+    display: flex;
+	justify-content: center;
+} 
+
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+ 
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-videos img {
+    opacity: 0.7;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+ opacity: 1.0;
+ border:1px solid rgb(206, 171, 171)
+}
+
+.categoria h2{
+    color: rgb(63, 20, 20)
+}
+
+footer {
+    background-color: #682020; 
+    color: white;
+    text-align: center; 
+    padding: 20px 0; 
+    margin-top: 40px;
+}
